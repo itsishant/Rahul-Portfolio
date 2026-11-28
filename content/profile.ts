@@ -49,9 +49,8 @@ export const roles = [
   {
     title: "SDE-1",
     when: "Jan 2025 → Dec 2025",
-    line: "E-signatures, verification APIs and the SureReach backend. Also an internal PDF RAG tool.",
+    line: "E-signatures",
   },
-  { title: "Intern, Python", when: "Oct 2024 → Dec 2024", line: "Scraping and data extraction pipelines for SureReach." },
 ];
 
 export const work = [
@@ -78,12 +77,6 @@ export const work = [
     tag: "live migration",
     line: "Moved usage based billing to signed callbacks while traffic kept flowing. Zero clients broke. Tenant isolation and SSRF guards went in too.",
     preview: ["$ meter.usage +1 page", "> sign(callback)    hmac", "> tenant org_42     isolated", "ok clients broken  0"],
-  },
-  {
-    title: "Verification APIs",
-    tag: "integrations",
-    line: "Identity, land record and credit checks. A pile of flaky upstream providers behind one clean endpoint with circuit breakers and retries.",
-    preview: ["$ verify --identity", "> provider_a   timeout, retry", "> provider_b   503, breaker open", "ok provider_c   200 in 212ms"],
   },
   {
     title: "SureSign",

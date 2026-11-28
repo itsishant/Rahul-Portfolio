@@ -16,7 +16,7 @@ A brief overview of the project, including its purpose and key features. Describ
 
 ## Skills
 
-- **Languages:** JavaScript, TypeScript
+- **Languages:** Python, JavaScript, TypeScript
 - **Frameworks:** React, Next.js
 - **Backend:** Node.js, Express
 - **Databases:** PostgreSQL, MongoDB
@@ -32,4 +32,3 @@ Feel free to reach out for collaborations or to discuss potential opportunities:
 ---
 
 Thank you for visiting my portfolio!
-
